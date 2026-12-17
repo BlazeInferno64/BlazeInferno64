@@ -1,5 +1,5 @@
 ### Introduction 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Montserrat&size=50&pause=1000&vCenter=true&random=false&width=435&height=100&lines=Hello+There!;Nice+to+meet+you)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Montserrat&size=50&pause=1000&vCenter=true&random=false&width=435&height=100&lines=Hello+There!;Nice+to+meet+you!)](https://git.io/typing-svg)
 
 <p align="center">
   <a href="https://github.com/blazeinferno64?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/blazeinferno64?color=4C1&logo=github"></a>
@@ -15,7 +15,7 @@
 </p>
 
 ### About
-Thanks for stumbling upon my GitHub account. I am a backend developer! On my GitHub, you will most likely find open-source software projects and cool repositories that may be useful to you.
+Thanks for stumbling upon my **GitHub account**! I am a **backend developer**! On my **GitHub**, you will most likely find open-source software projects and cool repositories that may be useful to you!
 
 [![My Profile View Counts](https://komarev.com/ghpvc/?username=blazeinferno64&label=PROFILE+VIEW+COUNT&style=for-the-badge&color=e91e63)](https://github.com/blazeinferno64)
 
